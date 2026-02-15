@@ -85,6 +85,8 @@ defmodule MaquinaLvShowcaseWeb do
       use MaquinaLv
       # Demo helper components
       import MaquinaLvShowcaseWeb.Components.Demo
+      # Layout helpers (component lists for sidebar navigation)
+      import MaquinaLvShowcaseWeb.Components.LayoutHelpers
 
       # Common modules used in templates
       alias Phoenix.LiveView.JS
