@@ -17,7 +17,9 @@ defmodule MaquinaLvShowcaseWeb.Router do
   scope "/", MaquinaLvShowcaseWeb do
     pipe_through :browser
 
-    get "/", PageController, :home
+    live_session :showcase, on_mount: [MaquinaLvShowcaseWeb.Hooks.CurrentPath] do
+      live "/", HomeLive
+    end
   end
 
   # Other scopes may use custom stacks.
