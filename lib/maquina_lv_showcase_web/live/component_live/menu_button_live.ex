@@ -38,7 +38,7 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.MenuButtonLive do
       <.api_table attrs={[
         %{name: "title", type: ":string", default: "-", values: "required"},
         %{name: "subtitle", type: ":string", default: "nil", values: "-"},
-        %{name: "icon", type: ":atom", default: "nil", values: "any icon name"},
+        %{name: "icon", type: ":string", default: "nil", values: "any icon name"},
         %{name: "text_icon", type: ":string", default: "nil", values: "-"},
         %{name: "submenu", type: ":boolean", default: "false", values: "true, false"},
         %{name: "class", type: ":string", default: "nil", values: "-"}

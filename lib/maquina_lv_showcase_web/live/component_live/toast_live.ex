@@ -4,7 +4,7 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.ToastLive do
   def mount(_params, _session, socket), do: {:ok, socket}
 
   def handle_event("show_toast", %{"variant" => variant}, socket) do
-    {:noreply, put_flash(socket, String.to_atom(variant), "This is a #{variant} toast message!")}
+    {:noreply, put_flash(socket, String.to_existing_atom(variant), "This is a #{variant} toast message!")}
   end
 
   def render(assigns) do

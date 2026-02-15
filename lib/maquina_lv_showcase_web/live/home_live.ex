@@ -55,7 +55,7 @@ defmodule MaquinaLvShowcaseWeb.HomeLive do
         <h2 class="text-2xl font-semibold">All Components</h2>
         <div class="grid gap-2 sm:grid-cols-2 md:grid-cols-3">
           <.link
-            :for={comp <- MaquinaLvShowcaseWeb.Components.LayoutHelpers.all_components()}
+            :for={comp <- all_components()}
             navigate={comp.path}
             class="rounded-lg border border-[var(--border)] p-3 hover:bg-[var(--accent)] transition-colors"
           >
