@@ -83,6 +83,8 @@ defmodule MaquinaLvShowcaseWeb do
       import MaquinaLvShowcaseWeb.CoreComponents
       # Maquina LV component library
       use MaquinaLv
+      # Demo helper components
+      import MaquinaLvShowcaseWeb.Components.Demo
 
       # Common modules used in templates
       alias Phoenix.LiveView.JS
