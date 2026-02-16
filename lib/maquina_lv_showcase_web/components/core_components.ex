@@ -26,7 +26,9 @@ defmodule MaquinaLvShowcaseWeb.CoreComponents do
   def button(%{rest: rest} = assigns) do
     assigns =
       assign_new(assigns, :class, fn ->
-        ["px-4 py-2 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-medium"]
+        [
+          "px-4 py-2 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-medium"
+        ]
       end)
 
     if rest[:href] || rest[:navigate] || rest[:patch] do
@@ -117,7 +119,13 @@ defmodule MaquinaLvShowcaseWeb.CoreComponents do
     ~H"""
     <div class="mb-2">
       <label class="flex items-center gap-2">
-        <input type="hidden" name={@name} value="false" disabled={@rest[:disabled]} form={@rest[:form]} />
+        <input
+          type="hidden"
+          name={@name}
+          value="false"
+          disabled={@rest[:disabled]}
+          form={@rest[:form]}
+        />
         <input
           type="checkbox"
           id={@id}
@@ -142,7 +150,11 @@ defmodule MaquinaLvShowcaseWeb.CoreComponents do
         <select
           id={@id}
           name={@name}
-          class={[@class || "w-full px-3 py-2 rounded-md border border-[var(--input)] bg-[var(--background)]", @errors != [] && @error_class]}
+          class={[
+            @class ||
+              "w-full px-3 py-2 rounded-md border border-[var(--input)] bg-[var(--background)]",
+            @errors != [] && @error_class
+          ]}
           multiple={@multiple}
           {@rest}
         >
@@ -163,7 +175,11 @@ defmodule MaquinaLvShowcaseWeb.CoreComponents do
         <textarea
           id={@id}
           name={@name}
-          class={[@class || "w-full px-3 py-2 rounded-md border border-[var(--input)] bg-[var(--background)]", @errors != [] && @error_class]}
+          class={[
+            @class ||
+              "w-full px-3 py-2 rounded-md border border-[var(--input)] bg-[var(--background)]",
+            @errors != [] && @error_class
+          ]}
           {@rest}
         >{Phoenix.HTML.Form.normalize_value("textarea", @value)}</textarea>
       </label>
@@ -183,7 +199,11 @@ defmodule MaquinaLvShowcaseWeb.CoreComponents do
           name={@name}
           id={@id}
           value={Phoenix.HTML.Form.normalize_value(@type, @value)}
-          class={[@class || "w-full px-3 py-2 rounded-md border border-[var(--input)] bg-[var(--background)]", @errors != [] && @error_class]}
+          class={[
+            @class ||
+              "w-full px-3 py-2 rounded-md border border-[var(--input)] bg-[var(--background)]",
+            @errors != [] && @error_class
+          ]}
           {@rest}
         />
       </label>

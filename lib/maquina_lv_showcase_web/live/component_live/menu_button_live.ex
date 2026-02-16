@@ -6,7 +6,11 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.MenuButtonLive do
   def render(assigns) do
     ~H"""
     <div class="max-w-4xl space-y-8">
-      <.page_header title="MenuButton" description="A button that reveals a submenu. Used within sidebars and navigation." tier="Interactive" />
+      <.page_header
+        title="MenuButton"
+        description="A button that reveals a submenu. Used within sidebars and navigation."
+        tier="Interactive"
+      />
 
       <.demo_section title="Default" description="A menu button with title and icon.">
         <div class="w-64">
@@ -29,10 +33,10 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.MenuButtonLive do
             <a href="#" class="block px-4 py-2 text-sm hover:bg-[var(--accent)]">Project Beta</a>
           </.menu_button>
         </div>
-        <:code>&lt;.menu_button title="Projects" icon="folder" submenu={true}&gt;
-  &lt;a href="#"&gt;Project Alpha&lt;/a&gt;
-  &lt;a href="#"&gt;Project Beta&lt;/a&gt;
-&lt;/.menu_button&gt;</:code>
+        <:code>&lt;.menu_button title="Projects" icon="folder" submenu=&#123;true&#125;&gt;
+          &lt;a href="#"&gt;Project Alpha&lt;/a&gt;
+          &lt;a href="#"&gt;Project Beta&lt;/a&gt;
+          &lt;/.menu_button&gt;</:code>
       </.demo_section>
 
       <.api_table attrs={[

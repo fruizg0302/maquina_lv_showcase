@@ -6,15 +6,19 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.DropdownLive do
   def render(assigns) do
     ~H"""
     <div class="max-w-4xl space-y-8">
-      <.page_header title="Dropdown" description="A simple dropdown container, typically used within sidebar or menu button contexts." tier="Simple" />
+      <.page_header
+        title="Dropdown"
+        description="A simple dropdown container, typically used within sidebar or menu button contexts."
+        tier="Simple"
+      />
 
       <.demo_section title="Default" description="Basic dropdown content wrapper.">
         <.dropdown>
           <p class="p-2">Dropdown content goes here</p>
         </.dropdown>
         <:code>&lt;.dropdown&gt;
-  &lt;p&gt;Dropdown content goes here&lt;/p&gt;
-&lt;/.dropdown&gt;</:code>
+          &lt;p&gt;Dropdown content goes here&lt;/p&gt;
+          &lt;/.dropdown&gt;</:code>
       </.demo_section>
 
       <.api_table attrs={[

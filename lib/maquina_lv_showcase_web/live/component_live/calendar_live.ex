@@ -9,11 +9,23 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.CalendarLive do
   def render(assigns) do
     ~H"""
     <div class="max-w-4xl space-y-8">
-      <.page_header title="Calendar" description="A date picker calendar component with single and range selection modes." tier="Interactive" />
+      <.page_header
+        title="Calendar"
+        description="A date picker calendar component with single and range selection modes."
+        tier="Interactive"
+      />
 
       <.demo_section title="Single Selection" description="Click a date to select it.">
-        <.calendar selected={@selected} month={@month} year={@year} mode={:single} input_name="demo_date" />
-        <:code>&lt;.calendar selected={@selected} month={@month} year={@year} mode={:single} input_name="date" /&gt;</:code>
+        <.calendar
+          selected={@selected}
+          month={@month}
+          year={@year}
+          mode={:single}
+          input_name="demo_date"
+        />
+        <:code>
+          &lt;.calendar selected=&#123;@selected&#125; month=&#123;@month&#125; year=&#123;@year&#125; mode=&#123;:single&#125; input_name="date" /&gt;
+        </:code>
       </.demo_section>
 
       <.api_table attrs={[

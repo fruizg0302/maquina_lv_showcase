@@ -9,7 +9,8 @@ defmodule MaquinaLvShowcase.Application do
   def start(_type, _args) do
     children = [
       MaquinaLvShowcaseWeb.Telemetry,
-      {DNSCluster, query: Application.get_env(:maquina_lv_showcase, :dns_cluster_query) || :ignore},
+      {DNSCluster,
+       query: Application.get_env(:maquina_lv_showcase, :dns_cluster_query) || :ignore},
       {Phoenix.PubSub, name: MaquinaLvShowcase.PubSub},
       # Start a worker by calling: MaquinaLvShowcase.Worker.start_link(arg)
       # {MaquinaLvShowcase.Worker, arg},

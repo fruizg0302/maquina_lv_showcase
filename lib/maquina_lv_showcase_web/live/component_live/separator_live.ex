@@ -6,7 +6,11 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.SeparatorLive do
   def render(assigns) do
     ~H"""
     <div class="max-w-4xl space-y-8">
-      <.page_header title="Separator" description="Visually or semantically separates content." tier="Simple" />
+      <.page_header
+        title="Separator"
+        description="Visually or semantically separates content."
+        tier="Simple"
+      />
 
       <.demo_section title="Horizontal" description="Default horizontal separator.">
         <div class="w-full space-y-4">
@@ -23,11 +27,16 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.SeparatorLive do
           <.separator orientation={:vertical} class="h-4" />
           <span>Right</span>
         </div>
-        <:code>&lt;.separator orientation={:vertical} class="h-4" /&gt;</:code>
+        <:code>&lt;.separator orientation=&#123;:vertical&#125; class="h-4" /&gt;</:code>
       </.demo_section>
 
       <.api_table attrs={[
-        %{name: "orientation", type: ":atom", default: ":horizontal", values: ":horizontal, :vertical"},
+        %{
+          name: "orientation",
+          type: ":atom",
+          default: ":horizontal",
+          values: ":horizontal, :vertical"
+        },
         %{name: "class", type: ":string", default: "nil", values: "-"},
         %{name: "rest", type: ":global", default: "-", values: "-"}
       ]} />

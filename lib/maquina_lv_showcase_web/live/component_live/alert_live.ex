@@ -6,7 +6,11 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.AlertLive do
   def render(assigns) do
     ~H"""
     <div class="max-w-4xl space-y-8">
-      <.page_header title="Alert" description="Displays a callout for important information with contextual variants." tier="Composite" />
+      <.page_header
+        title="Alert"
+        description="Displays a callout for important information with contextual variants."
+        tier="Composite"
+      />
 
       <.demo_section title="Default">
         <div class="w-full">
@@ -16,9 +20,9 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.AlertLive do
           </.alert>
         </div>
         <:code>&lt;.alert&gt;
-  &lt;.alert_title text="Heads up!" /&gt;
-  &lt;.alert_description text="You can add components to your app using the CLI." /&gt;
-&lt;/.alert&gt;</:code>
+          &lt;.alert_title text="Heads up!" /&gt;
+          &lt;.alert_description text="You can add components to your app using the CLI." /&gt;
+          &lt;/.alert&gt;</:code>
       </.demo_section>
 
       <.demo_section title="Variants" description="Alerts for different contexts.">
@@ -40,19 +44,24 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.AlertLive do
             <.alert_description text="Something went wrong." />
           </.alert>
         </div>
-        <:code>&lt;.alert variant={:info} icon={:info}&gt;
-  &lt;.alert_title text="Info" /&gt;
-  &lt;.alert_description text="This is an informational message." /&gt;
-&lt;/.alert&gt;
+        <:code>&lt;.alert variant=&#123;:info&#125; icon=&#123;:info&#125;&gt;
+          &lt;.alert_title text="Info" /&gt;
+          &lt;.alert_description text="This is an informational message." /&gt;
+          &lt;/.alert&gt;
 
-&lt;.alert variant={:destructive} icon={:circle_alert}&gt;
-  &lt;.alert_title text="Error" /&gt;
-  &lt;.alert_description text="Something went wrong." /&gt;
-&lt;/.alert&gt;</:code>
+          &lt;.alert variant=&#123;:destructive&#125; icon=&#123;:circle_alert&#125;&gt;
+          &lt;.alert_title text="Error" /&gt;
+          &lt;.alert_description text="Something went wrong." /&gt;
+          &lt;/.alert&gt;</:code>
       </.demo_section>
 
       <.api_table attrs={[
-        %{name: "variant", type: ":atom", default: ":default", values: ":default, :destructive, :info, :warning, :success"},
+        %{
+          name: "variant",
+          type: ":atom",
+          default: ":default",
+          values: ":default, :destructive, :info, :warning, :success"
+        },
         %{name: "icon", type: ":atom", default: "nil", values: "any icon name"},
         %{name: "class", type: ":string", default: "nil", values: "-"},
         %{name: "rest", type: ":global", default: "-", values: "-"}

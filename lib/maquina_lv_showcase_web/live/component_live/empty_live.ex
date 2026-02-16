@@ -6,9 +6,16 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.EmptyLive do
   def render(assigns) do
     ~H"""
     <div class="max-w-4xl space-y-8">
-      <.page_header title="Empty" description="Empty state placeholder for when there's no content to display." tier="Composite" />
+      <.page_header
+        title="Empty"
+        description="Empty state placeholder for when there's no content to display."
+        tier="Composite"
+      />
 
-      <.demo_section title="Default" description="Basic empty state with icon, title, and description.">
+      <.demo_section
+        title="Default"
+        description="Basic empty state with icon, title, and description."
+      >
         <div class="w-full">
           <.empty>
             <.empty_header>
@@ -24,18 +31,21 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.EmptyLive do
           </.empty>
         </div>
         <:code>&lt;.empty&gt;
-  &lt;.empty_header&gt;
-    &lt;.empty_media icon={:inbox} /&gt;
-    &lt;.empty_title text="No items found" /&gt;
-    &lt;.empty_description text="Get started by creating your first item." /&gt;
-  &lt;/.empty_header&gt;
-  &lt;.empty_content&gt;
-    &lt;button&gt;Create Item&lt;/button&gt;
-  &lt;/.empty_content&gt;
-&lt;/.empty&gt;</:code>
+          &lt;.empty_header&gt;
+          &lt;.empty_media icon=&#123;:inbox&#125; /&gt;
+          &lt;.empty_title text="No items found" /&gt;
+          &lt;.empty_description text="Get started by creating your first item." /&gt;
+          &lt;/.empty_header&gt;
+          &lt;.empty_content&gt;
+          &lt;button&gt;Create Item&lt;/button&gt;
+          &lt;/.empty_content&gt;
+          &lt;/.empty&gt;</:code>
       </.demo_section>
 
-      <.demo_section title="Search Empty State" description="Convenience component for search results.">
+      <.demo_section
+        title="Search Empty State"
+        description="Convenience component for search results."
+      >
         <div class="w-full">
           <.empty_search_state query="foobar" reset_path="#" />
         </div>
@@ -46,7 +56,9 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.EmptyLive do
         <div class="w-full">
           <.empty_list_state resource_name="projects" new_path="#" icon={:folder} />
         </div>
-        <:code>&lt;.empty_list_state resource_name="projects" new_path="#" icon={:folder} /&gt;</:code>
+        <:code>
+          &lt;.empty_list_state resource_name="projects" new_path="#" icon=&#123;:folder&#125; /&gt;
+        </:code>
       </.demo_section>
 
       <.api_table attrs={[

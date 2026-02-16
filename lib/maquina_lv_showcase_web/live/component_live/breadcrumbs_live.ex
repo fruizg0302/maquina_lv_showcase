@@ -6,7 +6,11 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.BreadcrumbsLive do
   def render(assigns) do
     ~H"""
     <div class="max-w-4xl space-y-8">
-      <.page_header title="Breadcrumbs" description="A navigation breadcrumb trail showing the current page's hierarchy." tier="Composite" />
+      <.page_header
+        title="Breadcrumbs"
+        description="A navigation breadcrumb trail showing the current page's hierarchy."
+        tier="Composite"
+      />
 
       <.demo_section title="Default">
         <.breadcrumbs>
@@ -29,16 +33,16 @@ defmodule MaquinaLvShowcaseWeb.ComponentLive.BreadcrumbsLive do
           </.breadcrumbs_list>
         </.breadcrumbs>
         <:code>&lt;.breadcrumbs&gt;
-  &lt;.breadcrumbs_list&gt;
-    &lt;.breadcrumbs_item&gt;
-      &lt;.breadcrumbs_link href="#"&gt;Home&lt;/.breadcrumbs_link&gt;
-    &lt;/.breadcrumbs_item&gt;
-    &lt;.breadcrumbs_item&gt;&lt;.breadcrumbs_separator /&gt;&lt;/.breadcrumbs_item&gt;
-    &lt;.breadcrumbs_item&gt;
-      &lt;.breadcrumbs_page&gt;Current&lt;/.breadcrumbs_page&gt;
-    &lt;/.breadcrumbs_item&gt;
-  &lt;/.breadcrumbs_list&gt;
-&lt;/.breadcrumbs&gt;</:code>
+          &lt;.breadcrumbs_list&gt;
+          &lt;.breadcrumbs_item&gt;
+          &lt;.breadcrumbs_link href="#"&gt;Home&lt;/.breadcrumbs_link&gt;
+          &lt;/.breadcrumbs_item&gt;
+          &lt;.breadcrumbs_item&gt;&lt;.breadcrumbs_separator /&gt;&lt;/.breadcrumbs_item&gt;
+          &lt;.breadcrumbs_item&gt;
+          &lt;.breadcrumbs_page&gt;Current&lt;/.breadcrumbs_page&gt;
+          &lt;/.breadcrumbs_item&gt;
+          &lt;/.breadcrumbs_list&gt;
+          &lt;/.breadcrumbs&gt;</:code>
       </.demo_section>
 
       <.demo_section title="With Ellipsis" description="Long trails can use an ellipsis.">
